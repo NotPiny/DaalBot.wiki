@@ -1,1 +1,1 @@
-# Documentation is on gitbook
+# [Documentation is on gitbook](https://docs.daalbot.xyz)
